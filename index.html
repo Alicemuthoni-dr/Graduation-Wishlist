@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muthoni's Graduation Wishlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎓 Muthoni's Graduation Wishlist</h1>
+    <p>After 2 years of late night study sessions,i am finally graduating.Thank you for celebrating with me.💖</p>
+  </header>
+  <div class="cash-fund">
+    <h2>💵 Cash Funds </h2>
+    <div class="payment-options">
+      <a href="https://paypal.me/YourUsername" class="payment-btn paypal" target="_blank">
+        <i class="fab fa-paypal"></i> PayPal
+      </a>
+      <a href="https://venmo.com/YourUsername" class="payment-btn venmo" target="_blank">
+        <i class="fab fa-vimeo-v"></i> Venmo
+      </a>
+      <label for="mpesa-toggle" class="payment-btn mpesa">
+        <i class="fas fa-mobile-alt"></i> MPesa
+      </label>
+    </div>
+  </div>
+  <input type="checkbox" id="MPesa" class="popup-toggle">
+  <div class="M-Pesa">
+    <label for="MPesa" class="close-btn">&times;</label>
+    <h3>M-Pesa Payment Instructions</h3>
+    <ol>
+      <li>Go to <strong>Send Money</strong>.</li>
+      <li>Enter <strong>Phone number:0702121139</strong>.</li>
+      <li>Amount: <input type="text" placeholder="e.g., KES 5,000" ></li>
+      <li>Enter your PIN and confirm.</li>
+    </ol>
+    <label for="MPesa" class="confirm-btn">I've Sent It</label>
+  </div>
+
+  <div class="wishlist-container">
+    <div class="wishlist-item">
+      <img src="https://images.pexels.com/photos/2438300/pexels-photo-2438300.jpeg" alt="Polaroid Camera">
+      <h3>Polaroid Camera</h3>
+      <p class="price">KES 21,995</p>
+      <p class="description">For capturing memories instantly!</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+    <div class="wishlist-item">
+      <img src="https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg" alt="Smart Watch">
+      <h3>Smart Watch</h3>
+      <p class="price">KES 2,500</p>
+      <p class="description">Tracks my runs.</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+    <div class="wishlist-item">
+      <img src="https://images.pexels.com/photos/16304596/pexels-photo-16304596.jpeg" alt="Engraved Bracelet">
+      <h3>Engraved Bracelet</h3>
+      <p class="price">KES 500</p>
+      <p class="description">Personalized with my name.</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="wishlist-item">
+      <img src="https://images.pexels.com/photos/5206940/pexels-photo-5206940.jpeg"alt="Scrubs">
+      <h3>Theatre Scrubs</h3>
+      <p class="price">KES 2,500</p>
+      <p class="description">Comfy scrubs for my next chapter!</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+  </div>
+  <input type="checkbox" id="thank-you-toggle" class="popup-toggle">
+  <div class="thank-you-popup">
+    <label for="thank-you-toggle" class="close-btn">&times;</label>
+    <h2>Thank You! 💖</h2>
+    <p>Your gift means the world to me!</p>
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDZtY2RlZ3F0b2V6dW5xY3JtN2V6Y2J6eGJ0N2RlYzB1eGZ1biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT5LMHxhOfscxPfIfm/giphy.gif" alt="Thank you" width="150">
+  </div>
+</body>
+</html>
